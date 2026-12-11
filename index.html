@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHER LABS — Kinetic Bio-Architecture &amp; Urban Cooling</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Continuous Innovation Ticker -->
+  <div class="ticker-bar" aria-label="Live concept metrics">
+    <div class="ticker-track">
+      <span>BIO-SKIN v4.2 // -4.8&deg;C URBAN HEAT REDUCTION</span>
+      <span>//</span>
+      <span>42 KG CO2 CAPTURED PER MODULE ANNUALLY</span>
+      <span>//</span>
+      <span>MODULAR TIMBER + ALGAE PHOTOBIOREACTOR FACADES</span>
+      <span>//</span>
+      <span>ZERO-GRID PASSIVE IRRIGATION LOOP</span>
+    </div>
+  </div>
+
+  <!-- Minimal Floating Nav -->
+  <header class="top-nav">
+    <div class="container nav-flex">
+      <a href="#top" class="brand">
+        <span class="brand-hex">&#11042;</span>
+        <span>AETHER<strong>LABS</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#thesis">Thesis</a>
+        <a href="#anatomy">Module Anatomy</a>
+        <a href="#simulator">Impact Simulator</a>
+        <a href="#roadmap">Pilot Roadmap</a>
+        <button type="button" class="btn-lime btn-sm" id="open-pilot-btn">Join Pilot</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Asymmetric Bento Hero -->
+    <section class="bento-hero">
+      <div class="container bento-grid">
+        <div class="bento-main">
+          <span class="mono-tag">[ CONCEPT 08 / URBAN CLIMATE INNOVATION ]</span>
+          <h1>Buildings That <span class="lime">Breathe</span>, Cool Cities, and Sequester Carbon</h1>
+          <p>
+            Aether Labs replaces inert glass-and-concrete curtain walls with modular timber-and-living-moss facades engineered for dense tropical megacities.
+          </p>
+          <div class="hero-actions">
+            <a href="#simulator" class="btn-lime">Run Cooling Simulator &darr;</a>
+            <a href="#anatomy" class="btn-dark-outline">Inspect Module Anatomy</a>
+          </div>
+        </div>
+
+        <div class="bento-photo">
+          <img src="./assets/images/bio-architecture.jpg" alt="Futuristic bio-architecture eco-city with living vertical gardens and skybridges" />
+        </div>
+
+        <div class="bento-stat">
+          <span class="mono-tag">THERMAL DELTA</span>
+          <strong>-4.8&deg;C</strong>
+          <p>Measured interior surface cooling vs. exposed concrete.</p>
+        </div>
+
+        <div class="bento-stat accent-border">
+          <span class="mono-tag">AIR PURIFICATION</span>
+          <strong>18 Trees</strong>
+          <p>Equivalent PM2.5 filtration per 100 m&sup2; of Aether Bio-Skin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Narrative Split Section (Different Layout Technique from Project 5) -->
+    <section class="sticky-section" id="thesis">
+      <div class="container sticky-layout">
+        <div class="sticky-left">
+          <span class="mono-tag">[ 01 / THE URBAN HEAT THESIS ]</span>
+          <h2>Concrete Traps Heat. Living Facades Invert It.</h2>
+          <p>
+            Scroll through the three interlocking systems that turn static building exteriors into self-regulating ecological membranes.
+          </p>
+          <button type="button" class="btn-lime" id="open-pilot-btn-2">Request Architectural Spec Sheet</button>
+        </div>
+
+        <div class="sticky-right">
+          <article class="narrative-block">
+            <span class="block-num">01</span>
+            <h3>Kinetic Louver Geometry</h3>
+            <p>
+              Humidity-sensitive biopolymer hinges open toward morning breezes and angle shut during peak afternoon solar radiation—zero motors required.
+            </p>
+          </article>
+          <article class="narrative-block">
+            <span class="block-num">02</span>
+            <h3>Micro-Algae Photobioreactor Glass</h3>
+            <p>
+              Translucent vertical tubes cultivate spirulina cultures that absorb direct sunlight for biomass energy while casting cool emerald daylight indoors.
+            </p>
+          </article>
+          <article class="narrative-block">
+            <span class="block-num">03</span>
+            <h3>Monsoon Rainwater Capillary Web</h3>
+            <p>
+              Roof runoff channels through porous terracotta substrates, sustaining bryophyte moss mats for up to 21 dry days without municipal water.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Module Hotspot Anatomy -->
+    <section class="section" id="anatomy">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono-tag">[ 02 / INTERACTIVE DIAGRAM ]</span>
+          <h2>Inspect the Bio-Skin Facade Module</h2>
+          <p>Select any numbered node on the architectural schematic to inspect its engineering layer.</p>
+        </div>
+
+        <div class="anatomy-grid">
+          <div class="diagram-stage">
+            <img src="./assets/images/module-diagram.svg" alt="Cross-section schematic of Aether Bio-Skin facade module" />
+            <button type="button" class="hotspot active" style="top:24%; left:28%;" data-node="canopy" aria-label="Inspect Moss Canopy Layer">1</button>
+            <button type="button" class="hotspot" style="top:52%; left:49%;" data-node="algae" aria-label="Inspect Algae Photobioreactor">2</button>
+            <button type="button" class="hotspot" style="top:74%; left:68%;" data-node="capillary" aria-label="Inspect Capillary Terracotta Core">3</button>
+            <button type="button" class="hotspot" style="top:34%; left:76%;" data-node="sensor" aria-label="Inspect Microclimate Telemetry Node">4</button>
+          </div>
+
+          <aside class="node-inspector" id="node-inspector">
+            <span class="mono-tag" id="node-code">LAYER 01 // LIVING MOSS MAT</span>
+            <h3 id="node-title">Bryophyte Evaporative Canopy</h3>
+            <p id="node-desc">
+              Rootless moss cushions trap airborne particulate matter (PM2.5) and lower facade surface temperatures through natural evapotranspiration.
+            </p>
+            <div class="node-spec" id="node-spec">
+              <span>Weight: 14 kg/m&sup2;</span>
+              <span>Lifespan: 25+ years</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Urban Cooling Simulator -->
+    <section class="section simulator-band" id="simulator">
+      <div class="container sim-box">
+        <div class="sim-controls">
+          <span class="mono-tag">[ 03 / CONCEPT IMPACT SIMULATOR ]</span>
+          <h2>Model Your Building’s Micro-Climate Impact</h2>
+          <p>Adjust facade area and sunlight exposure to estimate annual carbon capture and cooling impact.</p>
+
+          <div class="slider-group">
+            <label for="sim-area">Bio-Facade Area: <strong id="sim-area-val">1,200</strong> m&sup2;</label>
+            <input type="range" id="sim-area" min="200" max="5000" step="100" value="1200" />
+          </div>
+
+          <div class="slider-group">
+            <label for="sim-sun">Peak Solar Intensity: <strong id="sim-sun-val">75</strong>%</label>
+            <input type="range" id="sim-sun" min="30" max="100" step="5" value="75" />
+          </div>
+        </div>
+
+        <div class="sim-readout">
+          <div class="readout-tile">
+            <span>Surface Temp Drop</span>
+            <strong id="out-temp">-4.2&deg;C</strong>
+          </div>
+          <div class="readout-tile">
+            <span>Annual CO2 Captured</span>
+            <strong id="out-co2">50.4 Tons</strong>
+          </div>
+          <div class="readout-tile">
+            <span>HVAC Cooling Saved</span>
+            <strong id="out-energy">28%</strong>
+          </div>
+          <div class="readout-tile">
+            <span>Rainwater Buffered</span>
+            <strong id="out-water">38,400 L</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Milestone Strip -->
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="sec-head">
+          <span class="mono-tag">[ 04 / DEPLOYMENT TIMELINE ]</span>
+          <h2>From Lab Prototype to Urban District</h2>
+        </div>
+
+        <div class="roadmap-strip">
+          <article class="milestone">
+            <span class="mono-tag">PHASE 01 &bull; Q1 2026</span>
+            <h3>University Test Wall</h3>
+            <p>12-panel south-facing prototype installed at Smart City Innovation Pavilion.</p>
+          </article>
+          <article class="milestone">
+            <span class="mono-tag">PHASE 02 &bull; Q3 2026</span>
+            <h3>Modular Timber Retrofit</h3>
+            <p>Lightweight snap-on brackets certified for existing mid-rise commercial towers.</p>
+          </article>
+          <article class="milestone">
+            <span class="mono-tag">PHASE 03 &bull; 2027</span>
+            <h3>District Micro-Grid</h3>
+            <p>Networked building skins feeding live urban heat-island telemetry dashboards.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>&copy; <span id="year"></span> Aether Labs &mdash; Innovation Landing Page 2 (Project 08).</p>
+      <p>Experimental asymmetric bento &amp; sticky narrative architecture.</p>
+    </div>
+  </footer>
+
+  <!-- Pilot Inquiry Modal -->
+  <div class="modal" id="pilot-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pilot-title">
+      <button type="button" class="modal-close" id="close-pilot-btn" aria-label="Close">&times;</button>
+      <span class="mono-tag">[ ARCHITECTURAL PILOT ]</span>
+      <h3 id="pilot-title">Request Aether Bio-Skin Pilot Kit</h3>
+      <form id="pilot-form" class="pilot-form">
+        <label for="p-org">Studio / Organization</label>
+        <input type="text" id="p-org" placeholder="GreenGrid Architects" required />
+        <label for="p-email">Work Email</label>
+        <input type="email" id="p-email" placeholder="lead@studio.org" required />
+        <button type="submit" class="btn-lime">Request Spec Package</button>
+        <p class="pilot-status" id="pilot-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
